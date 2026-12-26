@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="235" viewBox="0 0 820 235" role="img" aria-labelledby="title">
+  <title id="title">Quy trình sửa lỗi cú pháp Nginx</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="820" height="235" rx="16" fill="#f8fafc"/>
+  <g fill="#e0f2fe" stroke="#0369a1">
+    <rect x="25" y="87" width="230" height="60" rx="10"/>
+    <rect x="300" y="87" width="160" height="60" rx="10"/>
+    <rect x="565" y="30" width="230" height="64" rx="10"/>
+    <rect x="565" y="143" width="230" height="64" rx="10"/>
+  </g>
+  <g fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M255 117H294"/>
+    <path d="M460 117H515V62H559"/>
+    <path d="M460 117H515V175H559"/>
+  </g>
+  <g fill="#0f172a" text-anchor="middle" font-family="sans-serif" font-size="16">
+    <text x="140" y="122">Thêm dấu ; sau proxy_pass</text>
+    <text x="380" y="122">Chạy nginx -t</text>
+    <text x="680" y="56">Kiểm tra đạt, Nginx đang chạy</text>
+    <text x="680" y="79">systemctl reload nginx</text>
+    <text x="680" y="169">Kiểm tra đạt, Nginx đã dừng</text>
+    <text x="680" y="192">systemctl restart nginx</text>
+  </g>
+</svg>
